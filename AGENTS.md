@@ -184,6 +184,9 @@ The folder MUST contain:
 - A technology stack and dependency inventory grounded in manifests, lockfiles, and
   tool configuration. Report resolved versions where recorded and identify declared
   constraints or unpinned tools where exact versions are unavailable.
+- A release log in `doc/releases.md` with the version, release date when available, and a
+  brief summary for each release. Use repository release records or Git tags as sources.
+  If no releases are recorded in the available sources, state that in the log.
 
 Verify the generated documents against their sources. Repository-specific instructions
 may identify the relevant sources and generation workflow. For agent-generated Markdown,

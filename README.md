@@ -313,7 +313,8 @@ instructions under your control.
 
 The shared instructions require coding agents to create and refresh a root `doc/` folder
 during approved work. It contains an architecture diagram, a technical log with
-AI-generated commit descriptions, and a technology stack and dependency inventory.
+AI-generated commit descriptions, a technology stack and dependency inventory, and a
+release log.
 Agents use existing repository tooling and metadata. The workflow requires no additional
 dependencies and works across platforms.
 
@@ -322,6 +323,7 @@ This repository's generated documentation is available locally:
 - [Architecture](./doc/architecture.md)
 - [Technical log](./doc/technical-log.md)
 - [Technology stack](./doc/technology-stack.md)
+- [Release log](./doc/releases.md)
 
 ## Contributing
 
