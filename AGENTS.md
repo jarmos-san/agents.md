@@ -164,6 +164,31 @@ Do not manually patch generated output to bypass the generation process.
 If the generation process is unavailable, broken, or undocumented, stop and report the
 issue.
 
+### Generated repository documentation
+
+Maintain a generated `doc/` folder at the repository root. As part of approved repository
+work, coding agents MUST create it if missing and refresh affected documents before
+completion. Use the repository's existing generation workflow where available. Otherwise,
+the coding agent regenerates the Markdown from repository sources and Git history. This
+workflow requires no specific shell, runtime, external AI service, or new dependencies.
+
+The folder MUST contain:
+
+- A Mermaid architecture diagram showing the main components and how they interact. Base
+  it on the repository structure and actual component relationships.
+- A technical log with the commit ID, changed file paths and statuses, and a brief
+  AI-generated description grounded in the commit diff for each available commit. Record
+  the history boundary if the checkout has incomplete history. A documentation snapshot
+  may describe its own staged change separately because its commit ID is assigned after
+  the snapshot is written. Reconcile that entry from Git on the next refresh.
+- A technology stack and dependency inventory grounded in manifests, lockfiles, and
+  tool configuration. Report resolved versions where recorded and identify declared
+  constraints or unpinned tools where exact versions are unavailable.
+
+Verify the generated documents against their sources. Repository-specific instructions
+may identify the relevant sources and generation workflow. For agent-generated Markdown,
+refresh the affected document from its sources and review the resulting diff.
+
 ## 6. Testing and Quality Assurance
 
 Run the relevant tests and quality checks before considering implementation complete.
