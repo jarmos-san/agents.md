@@ -309,21 +309,10 @@ separately authorised.
 This workflow allows the agent to do most of the repository analysis while keeping the final
 instructions under your control.
 
-## Generated repository documentation
+## Documentation guidance
 
-The shared instructions require coding agents to create and refresh a root `doc/` folder
-during approved work. It contains an architecture diagram, a technical log with
-AI-generated commit descriptions, a technology stack and dependency inventory, and a
-release log.
-Agents use existing repository tooling and metadata. The workflow requires no additional
-dependencies and works across platforms.
-
-This repository's generated documentation is available locally:
-
-- [Architecture](./doc/architecture.md)
-- [Technical log](./doc/technical-log.md)
-- [Technology stack](./doc/technology-stack.md)
-- [Release log](./doc/releases.md)
+The shared instructions suggest updating relevant documentation as part of approved
+work. Projects choose what to document, where to keep it, and which formats to use.
 
 ## Contributing
 
