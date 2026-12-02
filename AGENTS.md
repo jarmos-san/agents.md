@@ -164,6 +164,23 @@ Do not manually patch generated output to bypass the generation process.
 If the generation process is unavailable, broken, or undocumented, stop and report the
 issue.
 
+### Documentation guidance
+
+Follow the project's documentation conventions. When approved work changes behaviour,
+architecture, dependencies, or release information, consider whether the relevant
+documentation needs updating.
+
+Use the project's established documentation location and workflow. Documentation may
+live alongside source code, in a separate repository, or on an external platform such
+as Confluence.
+
+When documentation could help and the project has no clear convention, or when
+existing documentation leaves a gap, agents may suggest what to document, where to
+keep it, and how to maintain it. Suggestions may include architecture diagrams,
+technical change logs, technology and dependency inventories, or release notes.
+Tailor the format and level of detail to the intended readers. Repository-specific
+instructions may override this guidance.
+
 ## 6. Testing and Quality Assurance
 
 Run the relevant tests and quality checks before considering implementation complete.
