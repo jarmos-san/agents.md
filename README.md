@@ -309,11 +309,6 @@ separately authorised.
 This workflow allows the agent to do most of the repository analysis while keeping the final
 instructions under your control.
 
-## Documentation guidance
-
-The shared instructions suggest updating relevant documentation as part of approved
-work. Projects choose what to document, where to keep it, and which formats to use.
-
 ## Contributing
 
 Contributions that improve the clarity, correctness, and usefulness of the shared
